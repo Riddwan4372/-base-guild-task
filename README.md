@@ -140,5 +140,4 @@ Catatan Day 12–32 ada di repo [my-first-project](https://github.com/Riddwan437
 | 150 | [Day 150 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitiumDEX & Hodlerstation)](logs/day-150-multichain.md) |
 | 151 | [Day 151 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitVM Swap & Hodlerstation)](logs/day-151-multichain.md) |
 | 152 | [Day 152 - LitVM, GIWA & QMS Testnet Activities (Qwap, WolfDEX, Hodlerstation, Joseon & GIWA Playground)](logs/day-152-multichain.md) |
-
 | 153 | [Day 153 - LitVM & GIWA Testnet Activities (LitiumDEX, Hodlerstation & Joseon)](logs/day-153-multichain.md) |
