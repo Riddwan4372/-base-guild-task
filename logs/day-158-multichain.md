@@ -1,8 +1,20 @@
-Day 158 - opBNB Activities (MPC Unity)
+Day 158 - QMS & opBNB Activities (Qwap & MPC Unity)
 
 Date: 5 December 2026
 
 Today's on-chain activities:
+
+🔹 QMS Testnet (Qwap)
+- Swap and add liquidity transactions on Qwap (testnet.qwap.xyz)
+  Tx: 0xf03af97c3f3089b6b998d67ae98da0ada34dabfa90110873504f1bb38acb54db
+  Tx: 0xc877d74353288b1e562ce56b8ee5f307af8ec43324c14c5fa1a5e3bb2f91e7f5
+  Tx: 0x2dfa84ca9eef84a0cae592e73ad10abf986d1a42691a8cc167838d8f1b1773cf
+  Tx: 0x8cbb1e3ea86b0855c18f828424cd5dd2c54e6c1bd8273885d7bd4b685c3b26a5
+  Tx: 0xb00808622020da409d664b39e6cc37af925d6fe457fd610864d3ec110bf949c0
+  Tx: 0x3eb47d8b1dcbe6b364e7e34348629bfe9865ab8e8518a8dd11740499ee0c72ca
+  Tx: 0xea91c680963d9c1534b786d7ef5f856c092554268f83157de41f26f94def3c1f
+  Tx: 0x3a9a714b32292b7af2d7021c41ec645818c5cf0455ce1b330b15c00913fd2e1a
+  Tx: 0xda3c66e824a67c71090b74e751239df27ba2575f92fd7788636206fd2d67af76
 
 🔹 opBNB (MPC Unity)
 - Digging, cart dispatch, Forge refining, register and quest claim activities on MPC Unity (app.globalmpc.tech)
@@ -23,4 +35,4 @@ Today's on-chain activities:
   Tx: 0xf350eca35ed163a91c4d80f1f2fb8b0094d9232fd6264f8dbb1df9b8638d72c7
 
 Summary:
-Fifteen transactions on MPC Unity (opBNB). Documenting every transaction as part of my Web3 learning journey.
+Nine transactions on Qwap (QMS Testnet) and fifteen transactions on MPC Unity (opBNB). Twenty-four transactions in total. Documenting every transaction as part of my Web3 learning journey.
