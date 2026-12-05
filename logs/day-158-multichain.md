@@ -1,4 +1,4 @@
-Day 158 - QMS & opBNB Activities (Qwap & MPC Unity)
+Day 158 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitDEX, LitiumDEX, Hodlerstation & MPC Unity)
 
 Date: 5 December 2026
 
@@ -15,6 +15,25 @@ Today's on-chain activities:
   Tx: 0xea91c680963d9c1534b786d7ef5f856c092554268f83157de41f26f94def3c1f
   Tx: 0x3a9a714b32292b7af2d7021c41ec645818c5cf0455ce1b330b15c00913fd2e1a
   Tx: 0xda3c66e824a67c71090b74e751239df27ba2575f92fd7788636206fd2d67af76
+
+🔹 LitVM Testnet (LitDEX)
+- Swap transactions on LitDEX (litdex.test-hub.xyz/swap)
+  Tx: 0xee98bf996b6c368fefb91bb0d7c918e5827ca61b4878a47a424b267743f68c80
+  Tx: 0xd29853fc16f9288aa0424296536ccf458ac1dd6643a9757f8886d45f8a1f4c39
+
+🔹 LitVM Testnet (LitiumDEX)
+- Activities on LitiumDEX (litiumdex.org)
+  Tx: 0xbcac734401631aeb90870cfd1987db82213b4f8d70b03e6deb07611d1bf94e7a
+  Tx: 0x2f9dec4cd2963558f5d926d3de632a58e37391a0ac9b87df1614c81c0e0de7a0
+  Tx: 0xa3e9bc48b06892c32387164c556ee0c55d92c3738cc5f9da3e98f5e0fac64499
+  Tx: 0xa409331f56b0c9f5e5a2009ac776b916d9f87e8e89c88a8bedab32b4c8b91c69
+  Tx: 0xd2eca2f20bb7625849a8fb28aac558609d9d6b04991b016293cc59413219ba1f
+
+🔹 GIWA Testnet (Hodlerstation)
+- HodlerPoints activities (app.hodlerstation.xyz/points)
+  Tx: 0xbf86833920da2f8ddd3062ac8977b2d43aa0198d7503d6fbe017fff113be60a5
+  Tx: 0x6b80d8fe1e8876eec638b6c4e46e9f83bfcdefac8888facbb1fac6f00f1a33b3
+  Tx: 0x4cfa62605b76ea7e293050a84731b1dd309a5c24930a1b595caee0e78d1f5f29
 
 🔹 opBNB (MPC Unity)
 - Digging, cart dispatch, Forge refining, register and quest claim activities on MPC Unity (app.globalmpc.tech)
@@ -35,4 +54,4 @@ Today's on-chain activities:
   Tx: 0xf350eca35ed163a91c4d80f1f2fb8b0094d9232fd6264f8dbb1df9b8638d72c7
 
 Summary:
-Nine transactions on Qwap (QMS Testnet) and fifteen transactions on MPC Unity (opBNB). Twenty-four transactions in total. Documenting every transaction as part of my Web3 learning journey.
+Nine transactions on Qwap (QMS Testnet), two transactions on LitDEX (LitVM Testnet), five transactions on LitiumDEX (LitVM Testnet), three transactions on Hodlerstation (GIWA Testnet) and fifteen transactions on MPC Unity (opBNB). Thirty-four transactions in total. Documenting every transaction as part of my Web3 learning journey.
