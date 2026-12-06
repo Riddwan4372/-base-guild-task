@@ -146,4 +146,4 @@ Catatan Day 12–32 ada di repo [my-first-project](https://github.com/Riddwan437
 | 156 | [Day 156 - QMS, LitVM & GIWA Testnet Activities (Qwap, WolfDEX, DrunkenCats & Hodlerstation)](logs/day-156-multichain.md) |
 | 157 | [Day 157 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-157-multichain.md) |
 | 158 | [Day 158 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitDEX, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-158-multichain.md) |
-| 159 | [Day 159 - opBNB Activities (MPC Unity)](logs/day-159-multichain.md) |
+| 159 | [Day 159 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-159-multichain.md) |
