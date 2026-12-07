@@ -1,8 +1,36 @@
-Day 160 - opBNB Activities (MPC Unity)
+Day 160 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitVM Swap, Hodlerstation & MPC Unity)
 
 Date: 7 December 2026
 
 Today's on-chain activities:
+
+🔹 QMS Testnet (Qwap)
+- Swap and add liquidity transactions on Qwap (testnet.qwap.xyz)
+  Tx: 0xc7cde71965d2d8ab739ae0dba8837e2e44a4f774f0fc81195b33650002e04f91
+  Tx: 0x34d07c3443b44c8c83f6a957da5997d39a333c73a1436fcc1c3b37e36cb46355
+  Tx: 0x1f16664dd375129a96a654b4d19bf177266fc9a7720795b58105ca3bed650321
+  Tx: 0xcf31540075d0e15c3209b87989c8c5fe02b13ed58c91d2fc9e220e0a45587e17
+  Tx: 0x7fdda2302fbbb8489cc6a02d70bff12b7bbf7cc0fb2c2162186edee1b85532c3
+  Tx: 0xb4c0dbf3ffcce6fa1fabaad6b401eba21723cba12faf2142fe2f111a22286791
+  Tx: 0x1a9eed4d22e18f4da4cd017a70e30a40d0d481face4e2800f8e8b57776d4a4ee
+  Tx: 0x3ee8832c2a075058f7aacbbfc1df2f83816f09c2f5e190ea3329b5a80e66b1f8
+
+🔹 LitVM Testnet (LitVM Swap)
+- Swap transactions on LitVM Swap (litvmswap.com)
+  Tx: 0x9808c85469e45598ee140ab9684fd799b519bbf03814cbd770da4a7bbfbfb640
+  Tx: 0xea40d46c409e050cbedfa605e389fd15adc346724dec1a4cdc8254176fd15686
+  Tx: 0x84894235313354dd4d7bf0c7508e468cc3e43dc948938119418129e94f0c2d90
+  Tx: 0xff50017d2a692ecc91c7f987c9a8c42e93712e5e9cfd572ec022d83ecdf90849
+  Tx: 0x79ceff6c740377bb8f50fbcd3dcdc86e170ba7d7626214a2efc23d31d385c53b
+  Tx: 0x88058e896e405170426df02484c1e314a3fcdc4d9b7d838d0b66b56eb65c1d66
+  Tx: 0x596c51036616df15fd434a18945c53a57962cb81a58d3599d4af9e35e266fab7
+
+🔹 GIWA Testnet (Hodlerstation)
+- HodlerPoints activities (app.hodlerstation.xyz/points)
+  Tx: 0x14fa2d3efee475f8208a6126038ea4f9192d838d631bd714816d539ddfccc559
+  Tx: 0x5bbe33ca2a32a206b1a9c8fbced41f8421d3cd2ebd49669375d24cda3174c559
+  Tx: 0xbec07d3c33e22470cfe0f2f7b057ea1eb6660cd4dd6849f2ee3297841eeabf3e
+  Tx: 0x41082afddb0db783cd436cc58e1570e0f9dbf18ead57abba4bce18e20963041d
 
 🔹 opBNB (MPC Unity)
 - Digging, cart dispatch, Forge refining, register and quest claim activities on MPC Unity (app.globalmpc.tech)
@@ -22,4 +50,4 @@ Today's on-chain activities:
   Tx: 0x1acb997c81dcbaf5d7b779c091b3c8020d3096cb0a5dbed4c71788e3fc18f186
 
 Summary:
-Fourteen transactions on MPC Unity (opBNB). Fourteen transactions in total. Documenting every transaction as part of my Web3 learning journey.
+Eight transactions on Qwap (QMS Testnet), seven transactions on LitVM Swap (LitVM Testnet), four transactions on Hodlerstation (GIWA Testnet) and fourteen transactions on MPC Unity (opBNB). Thirty-three transactions in total. Documenting every transaction as part of my Web3 learning journey.
