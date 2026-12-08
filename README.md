@@ -3,7 +3,7 @@
 Catatan harian aktivitas onchain saya untuk task Base Guild dan eksplorasi multichain: deploy smart contract, swap, bridge, NFT, dan interaksi dApp.
 
 **Chain:** Base Mainnet · LitVM Testnet · dan beberapa testnet lain (lihat tiap catatan)
-**Periode:** Day 33 – Day 160
+**Periode:** Day 33 – Day 161
 
 ## Struktur
 
@@ -119,7 +119,7 @@ Catatan Day 12–32 ada di repo [my-first-project](https://github.com/Riddwan437
 | 129 | [Day 129 - QMS, GIWA & LitVM Testnet Activities (Qwap, Hodlerstation & LitVMSwap Launch)](logs/day-129-multichain.md) |
 | 130 | [Day 130 - LitVM, QMS & GIWA Testnet Activities (DrunkenCats, Qwap & Hodlerstation)](logs/day-130-multichain.md) |
 | 131 | [Day 131 - GIWA & LitVM Testnet Activities (Hodlerstation & LitVMSwap)](logs/day-131-multichain.md) |
-| 132 | [Day 132 - GIWA, LitVM & QMS Testnet Activities (Hodlerstation, LitVMPay, Lunaria, LitZap, LitStreams, Qwap & Forks.wiki)](logs/day-132-multichain.md) |
+| 132 | [Day 132 - GIWA, LitVM & QMS Testnet Activities (Hodlerstation, LitZap, LitStreams, Qwap & Forks.wiki)](logs/day-132-multichain.md) |
 | 133 | [Day 133 - LitVM, GIWA & QMS Testnet Activities (Orvex DEX, LitRoute, Hodlerstation & Qwap)](logs/day-133-multichain.md) |
 | 134 | [Day 134 - LitVM, GIWA & QMS Testnet Activities (Hodlerstation, LitZap & Qwap)](logs/day-134-multichain.md) |
 | 135 | [Day 135 - LitVM, GIWA & QMS Testnet Activities (Hodlerstation, Orvex & Qwap)](logs/day-135-multichain.md) |
@@ -133,12 +133,12 @@ Catatan Day 12–32 ada di repo [my-first-project](https://github.com/Riddwan437
 | 143 | [Day 143 - LitVM, GIWA & QMS Testnet Activities (LitDEX, LitiumDEX, Qwap & Hodlerstation)](logs/day-143-multichain.md) |
 | 144 | [Day 144 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitVM Swap & Hodlerstation)](logs/day-144-multichain.md) |
 | 145 | [Day 145 - LitVM, GIWA & QMS Testnet Activities (Qwap, WolfDEX, LitVM Swap & Hodlerstation)](logs/day-145-multichain.md) |
-| 146 | [Day 146 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitVM Swap & Hodlerstation)](logs/day-146-multichain.md) |
+| 146 | [Day 146 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitVM Swap, Hodlerstation)](logs/day-146-multichain.md) |
 | 147 | [Day 147 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitiumDEX, LitVM Swap & Hodlerstation)](logs/day-147-multichain.md) |
 | 148 | [Day 148 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitVM Swap & Hodlerstation)](logs/day-148-multichain.md) |
 | 149 | [Day 149 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitiumDEX & Hodlerstation)](logs/day-149-multichain.md) |
 | 150 | [Day 150 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitiumDEX & Hodlerstation)](logs/day-150-multichain.md) |
-| 151 | [Day 151 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitVM Swap & Hodlerstation)](logs/day-151-multichain.md) |
+| 151 | [Day 151 - LitVM, GIWA & QMS Testnet Activities (Qwap, LitiumDEX & Hodlerstation)](logs/day-151-multichain.md) |
 | 152 | [Day 152 - LitVM, GIWA & QMS Testnet Activities (Qwap, WolfDEX, Hodlerstation, Joseon & GIWA Playground)](logs/day-152-multichain.md) |
 | 153 | [Day 153 - LitVM & GIWA Testnet Activities (LitiumDEX, Hodlerstation & Joseon)](logs/day-153-multichain.md) |
 | 154 | [Day 154 - LitVM & GIWA Testnet Activities (WolfDEX, DrunkenCats, OrvexDEX, LitDEX & Hodlerstation)](logs/day-154-multichain.md) |
@@ -148,3 +148,4 @@ Catatan Day 12–32 ada di repo [my-first-project](https://github.com/Riddwan437
 | 158 | [Day 158 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitDEX, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-158-multichain.md) |
 | 159 | [Day 159 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-159-multichain.md) |
 | 160 | [Day 160 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitVM Swap, Hodlerstation & MPC Unity)](logs/day-160-multichain.md) |
+| 161 | [Day 161 - opBNB Activities (MPC Unity)](logs/day-161-multichain.md) |
