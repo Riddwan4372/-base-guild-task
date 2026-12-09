@@ -4,6 +4,7 @@ Catatan harian aktivitas onchain saya untuk task Base Guild dan eksplorasi multi
 
 **Chain:** Base Mainnet · LitVM Testnet · dan beberapa testnet lain (lihat tiap catatan)
 **Periode:** Day 33 – Day 162
+
 ## Struktur
 
 ```
