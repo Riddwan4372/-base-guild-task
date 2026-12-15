@@ -155,5 +155,4 @@ Catatan Day 12–32 ada di repo [my-first-project](https://github.com/Riddwan437
 | 165 | [Day 165 - QMS, LitVM, GIWA & opBNB Activities (Qwap, Multyra, OrvexDEX, Hodlerstation & MPC Unity)](logs/day-165-multichain.md) |
 | 166 | [Day 166 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-166-multichain.md) |
 | 167 | [Day 167 - QMS, LitVM, GIWA & opBNB Activities (Qwap, OrvexDEX, Hodlerstation & MPC Unity)](logs/day-167-multichain.md) |
-
 | 168 | [Day 168 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-168-multichain.md) |
