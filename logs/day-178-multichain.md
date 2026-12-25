@@ -1,0 +1,28 @@
+# Day 178 - opBNB Activities (MPC Unity)
+
+Date: 25 December 2026
+
+Today's on-chain activities:
+
+🔹 opBNB (MPC Unity)
+- Digging, cart dispatch, Forge refining, register and quest claim activities on MPC Unity (app.globalmpc.tech)
+  Tx: 0xadc9331a0a1c77872c5375e3a483b2f9ea848ef06afa51c120b22ea35eecd1b6
+  Tx: 0xd178220f94e8f0247f1afa2180f45dcbed1d083f54f3ee5f38d464f09e071400
+  Tx: 0x54dd57ce2b632f94a89bdf4be213bec88dd78645628787390665563104de1295
+  Tx: 0x8434fabe9c65aaede2219347b9f8988cf533a6c3ffd503e29a5fff4cdbb2a752
+  Tx: 0x86be4345349a87cf9c9c04e1724aa0765add9b5350705fab4a9f55a593afd99e
+  Tx: 0x6ccddf4dca2b43b3f6e5bb36183793e6d384a6b2ff6a2b9b6858e970de6c7290
+  Tx: 0x323ef1f58368e9649c2edcca60ab2a8825041f9e45c10c3fc95b2c628e24b645
+  Tx: 0xf0d712f109aa1a9606184a1bc036346bb336c8f62d610ea02035debf2d346821
+  Tx: 0xef6a1098038de09ed4334fa9ef5893d0d803f4cc5967eaa165f2af68854e056e
+  Tx: 0x6589908bbcc67b89079d1e46c2446e093663feacc5438f09d634f3276f7050c0
+  Tx: 0x6b7e6c21cebc4a82048780785fbac279beceea42edbdde78af637adf42d22a02
+  Tx: 0x6d34e3120599b59af05cbf04944105ddddeccae674cd989a415e299f55bff7e8
+  Tx: 0x2b9b73f5c6b30052b719fa10e3e06285a4ff6cac78133baf0c21b8f13cc996bd
+  Tx: 0x9693e3c60c71948114f735fedb3e89075d298a7c5385508398c2dae15f2b2c4f
+  Tx: 0x107a98f680c6b72e4671907819529f58c941ef6f9bc293431f58eb39414e3c9a
+  Tx: 0x3f246a85d12c6f23d38c9b0a365a768454aedcb5065323b90b2524d5ec5197e0
+  Tx: 0x3755b107d82e66e277355489350a01da0cad1d988e93a487e756275b4f4f5d33
+  Tx: 0x099e0602753e3164e048008319bd6501fa16c0746fbe3930175a60f4d70f4755
+
+Today I completed eighteen transactions on opBNB, all on MPC Unity. Documenting every transaction as part of my Web3 learning journey.
