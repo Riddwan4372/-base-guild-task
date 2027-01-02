@@ -3,7 +3,7 @@
 Catatan harian aktivitas onchain saya untuk task Base Guild dan eksplorasi multichain: deploy smart contract, swap, bridge, NFT, dan interaksi dApp.
 
 **Chain:** Base Mainnet · LitVM Testnet · dan beberapa testnet lain (lihat tiap catatan)
-**Periode:** Day 33 – Day 185
+**Periode:** Day 33 – Day 186
 
 ## Struktur
 
@@ -173,3 +173,4 @@ Catatan Day 12–32 ada di repo [my-first-project](https://github.com/Riddwan437
 | 183 | [Day 183 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-183-multichain.md) |
 | 184 | [Day 184 - QMS, LitVM, GIWA & opBNB Activities (Qwap, WolfDEX, Hodlerstation & MPC Unity)](logs/day-184-multichain.md) |
 | 185 | [Day 185 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-185-multichain.md) |
+| 186 | [Day 186 - QMS, LitVM, GIWA & opBNB Activities (Qwap, LitiumDEX, Hodlerstation & MPC Unity)](logs/day-186-multichain.md) |
